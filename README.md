@@ -36,11 +36,14 @@
 ---
 
 ## 🔗 Featured Projects
-- 🪪 Profile Card · HTML & CSS
-- 🌐 Landing Page · HTML, CSS & JavaScript
-- ✅ To-Do List App (with localStorage)  
-- 🌦 Weather App (API-based)  
-- 💰 Expense Tracker   
+
+- 🪪 [Profile Card](https://mzwandilem.github.io/Profile-card/) · HTML & CSS
+- 🌐 [Landing Page](https://mzwandilem.github.io/Landing-page/) · HTML, CSS & JavaScript
+- ✅ [To-Do App](https://mzwandilem.github.io/To-do-App/) · JavaScript & localStorage
+- ⏱️ [Pomodoro App](https://mzwandilem.github.io/Pomodoro/) · JavaScript, Task Management & localStorage
+- 🎬 [Movie App](https://mzwandilem.github.io/Movie-App/) · React, React Router, Context API & TMDB API
+- 💰 [Expense Tracker](https://expense-tracker-g6d.pages.dev/) · React, TypeScript, FastAPI & PostgreSQL
+  
 - 🧠 [More coming soon as I continue learning...](#)
 
 ---
