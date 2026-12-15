@@ -43,8 +43,9 @@
 - ⏱️ [Pomodoro App](https://mzwandilem.github.io/Pomodoro/) · JavaScript, Task Management & localStorage
 - 🎬 [Movie App](https://mzwandilem.github.io/Movie-App/) · React, React Router, Context API & TMDB API
 - 💰 [Expense Tracker](https://expense-tracker-g6d.pages.dev/) · React, TypeScript, FastAPI & PostgreSQL
-  
-- 🧠 [More coming soon as I continue learning...](#)
+- 🌤️ [SkylineWeather](https://mzwandilem.github.io/Weather-app/) · React, TypeScript & OpenWeather API
+
+🧠 [More coming soon as I continue learning...](#)
 
 ---
 
